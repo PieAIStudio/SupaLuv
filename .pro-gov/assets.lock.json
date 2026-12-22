@@ -5,7 +5,7 @@
   "registryProvenance": {
     "schema": "agent-assets-registry",
     "version": 1,
-    "hash": "sha256:5f66c6953b1c0076257d54574500404d1700961a7c84413bc0486809db33bb58",
+    "hash": "sha256:8dcb42113b12042dfeb1da6ef13cc4e871e3d993bbebde291aba8f3291d11b21",
     "assetCount": 16
   },
   "assets": [
@@ -77,7 +77,7 @@
       "id": "npx-skills/ui-ux-pro-max",
       "sourcePath": "skills/npx-skills/.agents/skills/ui-ux-pro-max",
       "delivery": "symlink",
-      "contentHash": "sha256:c50cdf3c1e2941640e66853496a24dd82d34c873cedae49648ea623366f776d2",
+      "contentHash": "sha256:cce67e9c37b953d4a1312c5507996aec195ac1248968a73192874ccd521457ce",
       "placement": "auto",
       "targetPath": ".agents/skills/ui-ux-pro-max"
     },
@@ -120,7 +120,7 @@
       "id": "pie-skills/design-before-build",
       "sourcePath": "skills/pie-skills/design-before-build",
       "delivery": "symlink",
-      "contentHash": "sha256:1e9f30072c416f6a1d14bb562e0d8aa56da2b96955e3413496288a4d195b83db",
+      "contentHash": "sha256:77b786095341cf24a702fae68f836594fc12ded8d3a45e9bc863f6beb2ac8c1e",
       "placement": "auto",
       "targetPath": ".agents/skills/design-before-build"
     },
@@ -128,7 +128,7 @@
       "id": "pie-skills/goalcascade",
       "sourcePath": "skills/pie-skills/goalcascade",
       "delivery": "symlink",
-      "contentHash": "sha256:0b126b3055964f7e1218c7ba7f5d07ab119cf8a5dbf5070fb5b5207920315ee6",
+      "contentHash": "sha256:1cae1b2c06db12ae6d1df86929daf9ce796b994561c285e7760de969cba4a11d",
       "placement": "auto",
       "targetPath": ".agents/skills/goalcascade"
     }
